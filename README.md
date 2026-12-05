@@ -82,6 +82,7 @@ Entry format: - Short note https://link , https://related-link
 - opencode, open source Claude Code alternative, works with any model https://opencode.ai/ , https://github.com/sst/opencode , https://www.producthunt.com/products/opencode , HN discussion https://news.ycombinator.com/item?id=44482504
 - How the Claude code tram thinks about verification https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/
 - https://aiengineeringfromscratch.com
+- Stanford CS329Z Engineering AI Agents course, RAG, tool use, DSPy, evals (slides, videos, readings) https://cs329z.stanford.edu/
 
 ### Links
 
