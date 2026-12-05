@@ -83,6 +83,7 @@ Entry format: - Short note https://link , https://related-link
 - How the Claude code tram thinks about verification https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/
 - https://aiengineeringfromscratch.com
 - Stanford CS329Z Engineering AI Agents course, RAG, tool use, DSPy, evals (slides, videos, readings) https://cs329z.stanford.edu/
+- AI agents for beginners, from architecture to a working sales lead enrichment agent (freeCodeCamp) https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/
 
 ### Links
 
