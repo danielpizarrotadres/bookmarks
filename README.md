@@ -165,6 +165,8 @@ Entry format: - Short note https://link , https://related-link
 
 ### Jobs
 
+- How I got promoted to staff engineer twice (Sean Goedecke), ship what the company prioritizes, get your manager invested https://www.seangoedecke.com/staff-engineer-promotions/
+
 ### Personal branding
 
 ### Business
