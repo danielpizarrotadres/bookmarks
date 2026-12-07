@@ -84,6 +84,7 @@ Entry format: - Short note https://link , https://related-link
 - https://aiengineeringfromscratch.com
 - Stanford CS329Z Engineering AI Agents course, RAG, tool use, DSPy, evals (slides, videos, readings) https://cs329z.stanford.edu/
 - AI agents for beginners, from architecture to a working sales lead enrichment agent (freeCodeCamp) https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/
+- Software design basics https://www.freecodecamp.org/news/learn-software-design-basics/
 
 ### Links
 
