@@ -70,6 +70,7 @@ Entry format: - Short note https://link , https://related-link
 - System design https://systemdesign.io
 - Devices controllers https://algomaster.io/learn/operating-systems/device-controllers-interrupts-and-dma
 - Practice system design interviews https://grind.lycana.ai/
+- Cybersecurity https://www.hackthebox.com/
 
 ### LLM
 
